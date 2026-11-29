@@ -276,15 +276,22 @@ const formNote = document.getElementById("formNote");
 bookingForm.addEventListener("submit", async function(event) {
   event.preventDefault();
 
+
+
   const booking = {
     name: document.getElementById("name").value.trim(),
     phone: document.getElementById("phone").value.trim(),
-    service: document.getElementById("service").value,
-    date: document.getElementById("date").value,
+    pincode: document.getElementById("pincode").value.trim(),
     address: document.getElementById("address").value.trim(),
-    message: document.getElementById("message").value.trim(),
-    createdAt: new Date().toISOString()
+    productCategory: document.getElementById("service").value,
+    issue: document.getElementById("message").value.trim(),
+    remarks: ""
   };
+
+
+  
+
+
 
   if (!/^[0-9]{10}$/.test(booking.phone)) {
     alert("Please enter a valid 10-digit mobile number.");
