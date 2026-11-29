@@ -39,7 +39,7 @@ const IMAGE_LINKS = {
 
 // 4. SOCIAL LINKS
 const SOCIAL_LINKS = {
-  WHATSAPP: "https://wa.me/919891819104",
+  WHATSAPP: "https://wa.me/918653728937",
   YOUTUBE: "",
   INSTAGRAM: "",
   FACEBOOK: ""
