@@ -6,10 +6,10 @@
 ========================================= */
 
 // 1. GOOGLE SHEET BOOKING CONNECTION
-const SHEET_WEB_APP_URL = ""; // Paste Google Apps Script URL here
+const SHEET_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzYfF1e3o3qbvl66N9PaxfAmL9d3tuSHVYOvuilDxSvTCfBb3dUdH0GhO_ZBVs-mUtq/exec"; // Paste Google Apps Script URL here
 
 // 2. WHATSAPP NUMBER (India, without +)
-const WHATSAPP_NUMBER = "919891819104";
+const WHATSAPP_NUMBER = "918653728937";
 
 // 3. IMAGE LINKS (Google Drive or direct image URL)
 const IMAGE_LINKS = {
