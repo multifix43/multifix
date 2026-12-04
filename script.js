@@ -228,40 +228,77 @@ if (FEEDBACKS.length) {
 }
 
 
+
+
+    
+   
 /* =========================================
-   BOOK SERVICE BUTTONS
+   MULTIFIX WHATSAPP BOOKING
 ========================================= */
 
+function openWhatsAppBooking(serviceName, details = "") {
+
+  const message =
+    "MULTIFIX SERVICE BOOKING\n\n" +
+    "Service: " + serviceName + "\n" +
+    (details ? "Details: " + details + "\n" : "") +
+    "\nPlease contact me for booking.";
+
+  const url =
+    "https://wa.me/" + WHATSAPP_NUMBER +
+    "?text=" + encodeURIComponent(message);
+
+  window.open(url, "_blank");
+}
+
+
+/* SERVICE BOOK BUTTONS */
+
 document.querySelectorAll(".book-btn").forEach(button => {
+
   button.addEventListener("click", () => {
-    const service = button.dataset.service;
-    const select = document.getElementById("service");
 
-    if (select) {
-      select.value = service;
-      if (!select.value) {
-        const option = document.createElement("option");
-        option.value = service;
-        option.textContent = service;
-        select.appendChild(option);
-        select.value = service;
-      }
-    }
+    openWhatsAppBooking(
+      button.dataset.service || "Service Booking"
+    );
 
-    document.getElementById("booking").scrollIntoView({
-      behavior: "smooth"
-    });
   });
+
 });
+
+
+/* APPLIANCE CATEGORY BOOKING */
+
+document.querySelectorAll("[data-category]").forEach(card => {
+
+  card.addEventListener("click", event => {
+
+    event.preventDefault();
+
+    openWhatsAppBooking(card.dataset.category);
+
+  });
+
+});
+
+
+/* PRODUCT ENQUIRY */
 
 document.querySelectorAll("[data-product]").forEach(link => {
-  link.addEventListener("click", () => {
-    const select = document.getElementById("service");
-    if (select) select.value = "Product Purchase";
-    const message = document.getElementById("message");
-    if (message) message.value = "Product enquiry: " + link.dataset.product;
+
+  link.addEventListener("click", event => {
+
+    event.preventDefault();
+
+    openWhatsAppBooking(
+      "Product Purchase",
+      link.dataset.product
+    );
+
   });
+
 });
+
 
 
 /* =========================================
