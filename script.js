@@ -315,15 +315,18 @@ bookingForm.addEventListener("submit", async function(event) {
 
 
 
-  const booking = {
-    name: document.getElementById("name").value.trim(),
-    phone: document.getElementById("phone").value.trim(),
-    pincode: document.getElementById("pincode").value.trim(),
-    address: document.getElementById("address").value.trim(),
-    productCategory: document.getElementById("service").value,
-    issue: document.getElementById("message").value.trim(),
-    remarks: ""
-  };
+  
+const booking = {
+  name: document.getElementById("name").value.trim(),
+  phone: document.getElementById("phone").value.trim(),
+  pincode: document.getElementById("pincode").value.trim(),
+  address: document.getElementById("address").value.trim(),
+  service: document.getElementById("service").value,
+  date: document.getElementById("date").value,
+  message: document.getElementById("message").value.trim(),
+  issue: document.getElementById("message").value.trim(),
+  remarks: ""
+};
 
 
   
