@@ -178,3 +178,136 @@ img { display: block; max-width: 100%; }
   .footer-main { grid-template-columns: 1fr 1fr; }
   .footer-main > div:first-child { grid-column: 1 / -1; }
 }
+
+
+
+
+/* ===== APPLIANCE CATEGORY SECTION ===== */
+
+.appliance-categories {
+  padding: 55px 6% 30px;
+  background: #fff;
+}
+
+.appliance-categories .section-heading {
+  margin-bottom: 30px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.category-card {
+  min-height: 150px;
+  padding: 18px 12px;
+  border-radius: 20px;
+  background: #f7f8fa;
+  border: 1px solid #f0f2f5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  text-align: center;
+  color: var(--dark);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  transition: .25s;
+}
+
+.category-card:hover {
+  transform: translateY(-4px);
+  border-color: #c9d9ff;
+  box-shadow: 0 10px 25px #10182810;
+}
+
+.category-icon {
+  width: 72px;
+  height: 72px;
+  display: grid;
+  place-items: center;
+  border-radius: 17px;
+  background: #fff;
+  color: var(--primary);
+  font-size: 34px;
+}
+
+/* ===== OUR SERVICES FOUR COLUMNS ===== */
+
+#serviceCards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+#serviceCards .service-card > img {
+  height: 185px;
+}
+
+/* ===== TABLET ===== */
+
+@media(max-width:900px) {
+  .category-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  #serviceCards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ===== MOBILE ===== */
+
+@media(max-width:650px) {
+  .appliance-categories {
+    padding: 40px 5% 20px;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .category-card {
+    min-height: 138px;
+    font-size: 13px;
+    padding: 14px 8px;
+  }
+
+  .category-icon {
+    width: 62px;
+    height: 62px;
+    font-size: 29px;
+  }
+
+  #serviceCards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  #serviceCards .service-card > img {
+    height: 135px;
+  }
+
+  #serviceCards .card-content {
+    padding: 12px;
+  }
+
+  #serviceCards .card-content h3 {
+    font-size: 14px;
+  }
+
+  #serviceCards .price-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  #serviceCards .book-btn {
+    width: 100%;
+  }
+}
+
